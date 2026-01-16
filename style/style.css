@@ -1,0 +1,455 @@
+html,
+body {
+    overflow-x: hidden;
+}
+
+/* hero-container-start */
+
+​.nav-logo {
+    height: 70px;
+    width: 70px;
+    border-radius: 50%;
+   
+}
+
+.nav .nav-item a:hover {
+    text-decoration: overline;
+    
+}
+
+.hero-container .row .indro-btn .dropup .btn {
+    width: 100px;
+
+}
+
+.hero-container .row .mt-4 .buy-btn .btn {
+    width: 170px;
+}
+
+.hero-img img {
+    position: relative;
+    bottom: 45px;
+    left: 50px;
+}
+
+.vertical-text {
+    position: relative;
+    border-radius: 3px;
+    writing-mode: vertical-rl;
+    text-orientation: upleft;
+    transform: rotate(180deg);
+    font-weight: 500;
+}
+
+.than-symbol {
+    width: 100px;
+    height: 100px;
+    background-color: #000;
+    color: #fff;
+    position: relative;
+    left: 400px;
+    top: 25px;
+}
+
+.less {
+    border-top-left-radius: 10px;
+}
+
+
+/* hero-container-end */
+
+
+/* artical-section */
+
+
+.artical-container .artical-img-1 {
+    /* background-image: url("/img/-original-imahgcthcjy9pyhn-removebg-preview.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; */
+    background-color: #fff;
+    content: "";
+    z-index: 100;
+    opacity: .9;
+}
+
+.artical-img-2 {
+    /* background-image: url("/img/Untitled_design1-removebg-preview.png");
+    background-size: cover;
+    background-position: center; */
+    background-color: #011936;
+    content: "";
+    z-index: 100;
+    opacity: .9;
+    justify-content: center;
+}
+
+.artical-img-1 .d-flex {
+    justify-content: center;
+    position: relative;
+    top: 550px;
+    color: #4575b0;
+}
+
+.artical-img-p {
+    color: #4575b0;
+    width: 450px;
+    display: flex;
+    justify-self: center;
+    position: relative;
+}
+
+.artical-img-2 .d-flex {
+    justify-content: center;
+    position: relative;
+    top: 550px;
+    color: #4575b0;
+}
+
+.artical-img-p-1 {
+    color: #4575b0;
+    width: 450px;
+    display: flex;
+    justify-self: center;
+    position: relative;
+    bottom: 38px;
+}
+
+
+/* artical-section */
+
+
+/* our-products */
+
+.our-products-container .d-wrap {
+    width: 600px;
+    display: flex;
+    justify-self: center;
+}
+
+.product-vertical-text {
+    height: 170px;
+    border-radius: 5px;
+    border: 2px solid gray;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+}
+
+.product-box {
+    display: flex;
+    justify-self: center;
+}
+
+.product-vertical-text-1 {
+    background-color: #113664;
+    color: #fff;
+    height: 170px;
+    width: 90px;
+    border-radius: 5px;
+    border: 2px solid gray;
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+}
+
+.product-text {
+    position: relative;
+    top: 42px;
+}
+
+.our-products-container .products-img-container {
+    display: flex;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 305px);
+    justify-content: space-around;
+}
+
+/* our-products-ens */
+
+
+/* sweatewear-section */
+
+.img-box {
+    width: 300px;
+    overflow: hidden;
+}
+
+.img-slide-rtl {
+    width: 100%;
+    transform: translateX(100%);
+    /* start on the right */
+    animation: slideRTL 1.6s ease-out forwards;
+}
+
+@keyframes slideRTL {
+    0% {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.slide-right {
+    /* starting off-screen to the left */
+    transform: translateX(-100%);
+    animation: slideInRight 2s ease-out forwards;
+}
+
+@keyframes slideInRight {
+    0% {
+        transform: translateX(-100%);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    .slide-right {
+        animation: none;
+        transform: none;
+        opacity: 1;
+    }
+}
+
+.sweatwear-container .col .light-text {
+    color: #f1f1f1;
+    font-size: 240px;
+    display: flex;
+    margin-left: 90px;
+}
+
+.sweat-white-shoe {
+    position: relative;
+}
+
+.bg-shoe-text {
+    position: absolute;
+}
+
+.sweatwear-container .sweatewear-img-1 img {
+    position: relative;
+    bottom: 10%;
+    width: 40vw;
+}
+
+.sweatwear-container .sweatewear-img-2 img {
+    position: relative;
+    bottom: 20%;
+    left: 50px;
+}
+
+.sweatwear-container p {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 17px;
+    font-weight: lighter;
+}
+
+.sweatwear-container .row .sweatwear-year {
+    color: #f1f1f1;
+    display: flex;
+    justify-content: center;
+    font-size: 300px;
+    letter-spacing: 1rem;
+    position: relative;
+    bottom: 30%;
+}
+
+.year-box .limit2 {
+    right: 20px;
+}
+
+.sweatwear-container .fall-edition {
+    position: relative;
+    border-radius: 3px;
+    writing-mode: vertical-rl;
+    text-orientation: upleft;
+    transform: rotate(180deg);
+    font-weight: 500;
+}
+
+.sweatwear-container .year-box .d-flex .limit {
+    position: relative;
+    bottom: 28px;
+
+}
+
+.sweatwear-container .year-box .fall {
+    position: relative;
+    background-color: #7b9592;
+    color: #fff;
+
+}
+
+.sweatwear-container .year-box p {
+    height: 290px;
+    position: relative;
+    top: 15px;
+}
+
+.sweatwear-container .year-box .box-img img {
+    height: 390px;
+    width: 500px;
+    position: relative;
+    left: 500px;
+    top: 10px;
+
+}
+
+.year-box-sm {
+    visibility: hidden;
+}
+
+.fall-winter-sm {
+    background-color: #7b9592;
+    color: #ffffff;
+}
+
+.year-img-sm {
+
+    background-color: #4c5e5e;
+
+
+}
+
+/* sweatewear-section */
+
+/* testimonial-section */
+
+.testimonial-container .feed .feed-content {
+    font-family: sans-serif;
+}
+
+.testimonial-container .feed .feed-content:hover {
+    position: relative;
+    bottom: 10px;
+    box-shadow: 4px 4px 4px 4px rgb(232, 226, 226);
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.testimonial-container .testimonial-no .no-two {
+    width: 45px;
+    height: 45px;
+    border: #000 solid;
+    border-radius: 50%;
+    position: relative;
+    bottom: 10px;
+}
+
+.testimonial-container .feed .feed-content img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.testimonial-container .subscribe-container {
+    color: #fff;
+    height: 60vh;
+    width: 80vw;
+    background-color: #4c5e5e;
+}
+
+.testimonial-container .subscribe-container input {
+    width: 255px;
+    border-radius: 50px;
+    padding: 10px;
+}
+
+.testimonial-container .subscribe-container .d-flex {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.testimonial-container .subscribe-container .chat-box {
+    width: 20vw;
+    height: 55vh;
+    background-color: #fff;
+}
+
+.testimonial-container .subscribe-container .chat-box .chat-box-content img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.chat-text {
+    font-weight: 500;
+}
+
+.chat-text-box {
+    width: 88px;
+    height: 40px;
+    background-color: beige;
+    position: relative;
+    left: 35px;
+}
+
+.testimonial-container .subscribe-container .chat-box .chat-text-box-two img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-self: end;
+}
+
+.chat-text-two {
+    width: 190px;
+    height: 79px;
+    background-color: #4c5e5e;
+    position: relative;
+    left: 10px;
+    color: #fff;
+}
+
+.chat-text-box-two {
+    position: relative;
+    top: 30px;
+}
+
+.chat-box-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-box .chat-btn .input-box {
+    width: 15vw;
+}
+
+.chat-btn i {
+    position: relative;
+    right: 7px;
+    bottom: 2px;
+}
+
+/* testimonial-section-end */
+
+/* footer-strat */
+
+.footer-container {
+    height: max-content;
+    width: 100vw;
+    background-color: #ffffff;
+
+}
+
+.footer-container .footer-content {
+    width: 100px;
+    color: gray;
+}
+
+.footer-container .footer-content-f-s {
+    width: 50px;
+    color: gray;
+}
+
+/* footer-end */
